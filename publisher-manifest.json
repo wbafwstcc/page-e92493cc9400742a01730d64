@@ -1,0 +1,124 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "c7ec6f1a1f26be46e3463309",
+  "owner": "wbafwstcc",
+  "repo": "page-e92493cc9400742a01730d64",
+  "title": "YuanYUYU",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e92493cc9400742a01730d64",
+      "a": "YuanYUYU",
+      "b": "",
+      "entity": "YuanYUYU",
+      "brand": "YuanYUYU",
+      "separator": "",
+      "path": "index.html",
+      "hash": "a06eecca7251d4a150d8ae772ecec4d419a031f0fe00379be051a5785771dd4d",
+      "content": {
+        "keyword1": "YuanYUYU",
+        "keyword2": "",
+        "primary_entity": "YuanYUYU",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "YuanYUYU 提供稳定高速的VPN梯子与机场订阅服务，支持多端客户端下载，覆盖流媒体解锁、游戏加速与跨境办公，欢迎访问官网查看套餐与使用说明。",
+          "AI_DESCRIPTION": "YuanYUYU 提供稳定高速的VPN梯子与机场订阅服务，支持多端客户端下载，覆盖流媒体解锁、游戏加速与跨境办公，欢迎访问官网查看套餐与使用说明。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,sans-serif;background:#FFF9F5;color:#2B2422;font-size:16px;line-height:1.65}header{background:#FFFDFB;border-bottom:3px solid #E86A5A;padding:0.75rem 1rem}nav{display:flex;flex-wrap:wrap;gap:0.65rem 1rem;justify-content:center}nav a{color:#C44536;text-decoration:none;font-weight:600}main{max-width:960px;margin:0 auto;padding:1rem 1rem 2rem}h1{font-size:1.75rem;color:#C44536;margin:0.4rem 0 0.9rem}h2{font-size:1.4rem;color:#D4563A;margin:1.6rem 0 0.75rem;padding-bottom:0.3rem;border-bottom:2px solid #FFD4C8}h3{font-size:1.12rem;color:#B84A3A;margin:0.8rem 0 0.4rem}p,li{margin-bottom:0.7rem}ul{padding-left:1.2rem}.row{display:flex;flex-wrap:wrap;gap:1.2rem;align-items:flex-start;margin:1rem 0}.row.reverse{flex-direction:row-reverse}.col{flex:1;min-width:260px}.panel{background:#FFF;border:1px solid #F0C8BE;border-radius:8px;padding:1rem}.plans{display:flex;flex-wrap:wrap;gap:1rem}.plan{flex:1;min-width:240px;background:#FFF;border:1px solid #F0C8BE;border-radius:8px;padding:1.1rem}.plan.featured{border:3px solid #E86A5A;background:#FFF5F2}.price{font-size:1.25rem;font-weight:700;color:#C44536}.annual{color:#7A4A42;font-size:0.95rem;margin:0.3rem 0 0.7rem}.clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0.8rem}.card{background:#FFF;border:1px solid #F2D0C8;border-radius:8px;padding:0.9rem;text-align:center}.card a{display:block;margin-top:0.45rem;color:#C44536;font-weight:700;text-decoration:none}details{background:#FFF;border:1px solid #F0D0C8;margin:0.55rem 0;padding:0.7rem 0.85rem;border-radius:6px}summary{font-weight:700;color:#C44536}aside.ad{background:#FFE8E0;border:1px dashed #E86A5A;padding:0.9rem;text-align:center;margin:1.2rem 0;color:#8A4038}footer{background:#F8EDE8;padding:1.4rem 1rem;margin-top:1rem;font-size:0.92rem}footer a{color:#A05040;text-decoration:none;margin-right:0.75rem}footer ul{list-style:none;padding:0}footer li{margin:0.25rem 0}@media (max-width:640px){body{font-size:17px}h1{font-size:1.55rem}.row,.row.reverse{flex-direction:column}}</style><header><nav><a href=\"#intro\">品牌简介</a><a href=\"#scenes\">使用场景</a><a href=\"#guide\">操作说明</a><a href=\"#plans\">套餐方案</a><a href=\"#clients\">客户端下载</a><a href=\"#faq\">常见问题</a><a href=\"#sitemap\">网站地图</a></nav></header><main><section id=\"intro\" class=\"row\"><div class=\"col\"><h1>YuanYUYU 官方网站 · 高速梯子与机场订阅</h1><p>YuanYUYU 面向需要稳定跨境连接的用户，把机场订阅、多平台客户端和线路优化放在同一套服务里。你可以用熟悉的代理工具导入订阅，按地区选择节点，完成网页访问、资料检索、会议连线和娱乐加速。本页是 YuanYUYU 官网说明页，集中介绍品牌定位、适用场景、操作步骤、套餐差异以及客户端选择要点。</p><p>服务强调可落地：先选对流量与设备数量，再在对应系统安装客户端，最后导入订阅并开启自动更新。旗舰与团队方案额外提供原生流媒体解锁、IPLC 游戏向优化和更优先的工单通道，适合长时间在线或多人共用的情况。</p></div><div class=\"col panel\"><h3>官方身份与使用原则</h3><p>请通过本站公布的套餐与客户端说明识别 YuanYUYU 官方信息。订阅仅用于本人或团队授权设备，不公开传播配置。节点会随线路质量调整，客户端保持订阅自动更新即可同步，不必反复更换手动列表。</p><p>热门方向覆盖香港、日本、新加坡、美国等常用地区，普通线路与专线池并存。基础版适合轻度浏览，旗舰版面向流媒体与游戏，团队版面向多设备与定制路由需求。</p></div></section><section id=\"scenes\"><h2>使用场景</h2><div class=\"row reverse\"><div class=\"col panel\"><h3>跨境办公与学习</h3><p>远程会议、云文档、代码仓库和学术数据库对延迟与稳定性更敏感。选择靠近目标站点的节点，避免在同一高峰线路上挤占带宽，一般即可满足持续在线。</p><h3>流媒体与资料站</h3><p>基础版可解锁常见影音需求；旗舰版与团队版强调全节点原生解锁，更适合长时间 1080P/4K 播放。若片源校验地区，优先使用标注对应区域的优质节点。</p></div><div class=\"col\"><h3>游戏与实时通话</h3><p>旗舰版含 IPLC 专线游戏加速优化，适合对抖动敏感的对战与开黑。团队版提供 VIP 高带宽节点，多人同时在线时更从容。</p><h3>出行与多设备</h3><p>手机、电脑、平板可按套餐设备上限同时在线。出差切换网络时，先测延迟再锁定节点，比频繁跳转更稳。家庭或小团队可直接考虑团队版的设备与路由定制空间。</p></div></div></section><section id=\"guide\"><h2>操作说明</h2><div class=\"row\"><div class=\"col\"><ol><li>根据每月流量、同时在线台数和是否需要 IPLC / 全节点解锁，在套餐方案中选定基础版、旗舰版或团队版。</li><li>通过官方购买渠道完成下单后，在用户中心复制订阅地址（本页不设表单，避免误填）。</li><li>打开下方「客户端选择」按系统安装对应应用，优先使用仍在维护的 Clash 系、Shadowrocket、Stash 等常见工具。</li><li>在客户端中粘贴订阅或使用二维码导入，开启定时更新，让节点与规则自动同步。</li><li>连接后先访问目标网站或测延迟，再把常用节点加入收藏。异常时更新订阅或更换同区域备用线路。</li></ol></div><div class=\"col panel\"><h3>导入后的小建议</h3><p>规则模式建议保留分流：国内直连、跨境走代理，减少无关流量占用套餐额度。游戏请单独指定 IPLC 或低延迟节点，不要和 4K 下载抢同一条拥挤线路。</p><p>iOS 需使用商店应用导入；Windows / macOS / Android 注意系统代理或 TUN 模式是否开启。软路由用户把订阅填入支持的插件即可，团队版可配合企业定制路由。</p></div></div></section><section id=\"plans\"><h2>套餐方案</h2><p>价格按自然月计费，年付已折算展示。流量为每月极速额度，到期按套餐周期重置。设备数为同时在线上限，并非注册账号数量。</p><div class=\"plans\"><article class=\"plan\"><h3>基础版</h3><p class=\"price\">¥15/月</p><p class=\"annual\">按年付仅需 ¥150/年</p><ul><li>每月 100GB 极速流量</li><li>支持 3 台设备同时在线</li><li>解锁基础流媒体</li><li>普通线路节点池</li></ul></article><article class=\"plan featured\"><h3>旗舰版（推荐）</h3><p class=\"price\">¥35/月</p><p class=\"annual\">按年付仅需 ¥350/年</p><ul><li>每月 300GB 极速流量</li><li>支持 5 台设备同时在线</li><li>全节点原生流媒体解锁</li><li>IPLC 专线游戏加速优化</li><li>7x24 优先工单支持</li></ul></article><article class=\"plan\"><h3>团队版</h3><p class=\"price\">¥85/月</p><p class=\"annual\">按年付仅需 ¥850/年</p><ul><li>每月 1000GB 极速流量</li><li>支持 20 台设备同时在线</li><li>VIP 专属高带宽节点</li><li>支持企业定制路由</li><li>专属客户经理服务</li></ul></article></div></section><section id=\"clients\"><h2>客户端选择与官网下载指引</h2><p>YuanYUYU 以订阅为核心，不绑定单一封闭客户端。请按设备选择仍在更新的应用，从系统应用店或项目发布页获取安装包，再导入官网下发的订阅。本站提供适配说明，不托管过期安装包，以免版本滞后。</p><div class=\"clients\"><div class=\"card\"><h3>Windows</h3><p>推荐 Clash Verge、FlClash 等可导入订阅的图形客户端，开启系统代理或 TUN。</p><a href=\"#clients\">Windows 下载说明</a></div><div class=\"card\"><h3>macOS</h3><p>常用 ClashX Meta 或 Surge。导入后检查权限与分流规则，菜单栏可快速切节点。</p><a href=\"#clients\">macOS 下载说明</a></div><div class=\"card\"><h3>Android</h3><p>Clash Meta for Android 覆盖订阅、规则与分应用代理，适合随时切换网络。</p><a href=\"#clients\">Android 下载说明</a></div><div class=\"card\"><h3>iOS</h3><p>Shadowrocket、Stash、Quantumult X 均可。需通过商店获取应用后粘贴订阅。</p><a href=\"#clients\">iOS 下载说明</a></div><div class=\"card\"><h3>软路由 / Linux</h3><p>OpenWrt、旁路由将订阅写入支持的插件，团队版可配合定制路由策略。</p><a href=\"#clients\">路由端说明</a></div><div class=\"card\"><h3>电视与平板</h3><p>盒子或平板安装对应 Clash 客户端后导入同一订阅，注意设备数计入同时在线上限。</p><a href=\"#clients\">其他设备说明</a></div></div><p>若某一端无法导入，先确认订阅格式为通用 Clash / SIP008 兼容链接，再核对客户端协议支持。旗舰与团队用户可通过优先工单获取针对性配置示例。</p></section><section id=\"faq\"><h2>常见问题</h2><details><summary>YuanYUYU 是机场还是传统 VPN？</summary><p>YuanYUYU 同时覆盖机场订阅与常见 VPN/代理客户端用法。你得到的是可更新的节点池和规则，既可用于日常梯子访问，也可在游戏与流媒体场景按线路挑选，不必单独再找一套工具链。</p></details><details><summary>如何完成客户端下载并开始使用？</summary><p>先在套餐中选定方案并取得订阅，再回到本页「客户端选择」按 Windows、macOS、Android、iOS 等安装对应软件，粘贴订阅、开启自动更新后连接节点即可。官网下载指引只说明适配关系，安装包请走应用商店或项目正式发布页。</p></details><details><summary>三个套餐该怎么选？</summary><p>轻度浏览与三台设备内用基础版即可。需要全节点原生流媒体、IPLC 游戏优化和优先工单时选旗舰版。家庭、工作室或多达二十台设备、需要定制路由时选团队版。年付价格已在方案中列出，相当于用约十个月费用覆盖全年。</p></details><details><summary>流量与设备数如何计算？</summary><p>流量按套餐周期内的实际代理流量累计，国内直连一般不计入。设备数指同时在线的客户端实例。超出同时在线上限时，新连接可能失败，需下线空闲设备或升级套餐。</p></details><details><summary>节点失效或速度变慢怎么办？</summary><p>先在客户端更新订阅，再换同区域备用节点。高峰期避开热门共享线路，游戏走 IPLC 或低延迟专线。若整区异常，旗舰与团队用户可走优先工单，普通用户按公告等待线路轮换。</p></details><details><summary>是否支持流媒体解锁和 4K？</summary><p>基础版覆盖基础流媒体。旗舰版与团队版强调全节点原生解锁，更适合长时间高码率播放。实际效果仍取决于片源策略与当时线路负载，建议选用标注对应地区的优质节点并关闭冲突的旧规则。</p></details></section><aside class=\"ad\">广告位：YuanYUYU 官网展示合作与品牌投放入口，具体档期请通过官方客服通道咨询，本区域仅为版位说明。</aside><section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main><footer id=\"sitemap\"><h3>网站地图</h3><ul><li><a href=\"#intro\">品牌简介</a></li><li><a href=\"#scenes\">使用场景</a></li><li><a href=\"#guide\">操作说明</a></li><li><a href=\"#plans\">套餐方案</a></li><li><a href=\"#clients\">客户端下载</a></li><li><a href=\"#faq\">常见问题</a></li></ul><h3>友情链接</h3><p><a href=\"#\">合作加速社区</a><a href=\"#\">网络工具导航</a><a href=\"#\">远程办公手册</a><a href=\"#\">流媒体分区说明</a></p><p>YuanYUYU 官方网站 · 机场订阅与客户端下载说明页。保留品牌原意，仅提供公开可阅读的套餐与操作信息。</p></footer>",
+          "hash": "caf87b897c91e56d9bcaf1409b2974b4341f6d780243c05d8695be5670b45976",
+          "seo": {
+            "title": "YuanYUYU官网 | 高速VPN梯子网络加速与机场客户端下载",
+            "keywords": "YuanYUYU,YuanYUYU机场,YuanYUYU VPN,梯子,网络加速,加速器,客户端下载,官网下载,机场订阅,IPLC",
+            "description": "YuanYUYU 提供稳定高速的VPN梯子与机场订阅服务，支持多端客户端下载，覆盖流媒体解锁、游戏加速与跨境办公，欢迎访问官网查看套餐与使用说明。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "zhizhuogaokao.cn",
+    "host": "p-2370022548.zhizhuogaokao.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [
+    {
+      "host": "zhizhuogaokao.cn",
+      "url": "https://zhizhuogaokao.cn/",
+      "label": "MisakaAirport",
+      "apex": "zhizhuogaokao.cn",
+      "kind": null,
+      "identity": "xrfqywhwctd/page-deab31ab5ba2845e42dfbbad"
+    },
+    {
+      "host": "fbpbibx.cn",
+      "url": "https://fbpbibx.cn/",
+      "label": "YuanYUYU",
+      "apex": "fbpbibx.cn",
+      "kind": null,
+      "identity": "hjvpjsxb/page-430735fb3b757125016c3980"
+    },
+    {
+      "host": "realnodessr.com",
+      "url": "https://realnodessr.com/",
+      "label": "YuanYUYU",
+      "apex": "realnodessr.com",
+      "kind": null,
+      "identity": "shvyrwg/page-41ed48b8c111e3063c57b98f"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "b9623bc1f31384b2f2d4c9ed27eef2728b1bf0d27a5e823f1f51704db176749a",
+    "sitemap.xml": "ad0a1adfb20fcb80fbc4e817b874549aaaff8cdcbc7561e7740d953a5fbb86a9",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f1bb0b73b0322f1839bc6476215d735af4be75bf220b5d0886d68375d1d1faab",
+    "robots.txt": "756c4f336e4677f471af0e21cda530089b99a03fbdc9dae554ab004926f56119",
+    "90fea632bba19afed071856cc03a2518.txt": "ea05ef00ae7717a8db663c268823babffd45377610c0791ae77b834e35a64bfc"
+  },
+  "revision": "5f01371a2c573b8898af20c08e85816589abb6a989483a99dd7965e8f76eb3f9"
+}

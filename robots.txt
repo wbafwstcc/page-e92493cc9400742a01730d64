@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-2370022548.zhizhuogaokao.cn/sitemap.xml
